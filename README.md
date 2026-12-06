@@ -21,7 +21,6 @@ self-owned, sanitized showcases of research methods and engineering delivery.
 | [quant-trading-system](https://github.com/Leonard-Don/quant-trading-system) | A-share research infrastructure with backtesting, realtime market monitoring, industry heatmaps and paper-trading workflows. | Backtest logic, factor validation, data fallbacks, screenshots and regression tests. |
 | [super-pricing-system](https://github.com/Leonard-Don/super-pricing-system) | Asset-pricing and macro research platform with CAPM/FF3/DCF experiments, macro-factor dashboards and evidence-quality diagnostics. | Pricing models, research APIs, workflow orchestration and frontend/backend integration. |
 | [index-inclusion-research](https://github.com/Leonard-Don/index-inclusion-research) | Empirical-finance toolkit for event studies, matched controls, permutation tests and clustered standard errors. | Research design, reproducible pipelines, robustness tables and limitations. |
-| [rayn-strategy](https://github.com/Leonard-Don/rayn-strategy) | Offline crypto research scaffold with bounded-grid and momentum backtests, risk checks and public-data tooling. | Backtest engines, accounting assumptions, configuration profiles and regression tests. |
 
 ## Additional research and trading-system experience
 
@@ -55,8 +54,6 @@ AI-assisted implementation is supported by inspectable code and tests.
 ## Other engineering projects
 
 - [QuantTradingApp](https://github.com/Leonard-Don/QuantTradingApp): Android stock-research demo with Kotlin, Room, local screening and review notes.
-- [etf-512400](https://github.com/Leonard-Don/etf-512400): local-first ETF research console with quotes, NAV checks, factor signals and source-health diagnostics.
-- [yieldwise](https://github.com/Leonard-Don/yieldwise): geospatial analytics with PostGIS, maps, candidate queues and local research memos.
 
 Private/company code, credentials, account-connected trading systems and
 sensitive runtime data are not published here.
