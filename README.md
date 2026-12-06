@@ -11,9 +11,6 @@ I also support empirical financial research through event studies, DID,
 matched controls and robustness checks. Public repositories below are
 self-owned, sanitized showcases of research methods and engineering delivery.
 
-Open to Quantitative Research, Quant Development, Research Engineering,
-Trading Systems and AI Workflow roles in Singapore, Hong Kong, the UAE
-and remote teams.
 
 [LinkedIn](https://www.linkedin.com/in/zihan-tang-quant/) | [Public repositories](https://github.com/Leonard-Don?tab=repositories)
 
