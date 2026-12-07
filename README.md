@@ -1,4 +1,4 @@
-# Hi, I'm Zihan 👋
+# Hi, I'm Leonard-Don 👋
 
 I build software for exploring financial data, testing research ideas, and making results easier to inspect.
 
