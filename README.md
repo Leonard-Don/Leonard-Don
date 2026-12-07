@@ -22,16 +22,6 @@ self-owned, sanitized showcases of research methods and engineering delivery.
 | [super-pricing-system](https://github.com/Leonard-Don/super-pricing-system) | Asset-pricing and macro research platform with CAPM/FF3/DCF experiments, macro-factor dashboards and evidence-quality diagnostics. | Pricing models, research APIs, workflow orchestration and frontend/backend integration. |
 | [index-inclusion-research](https://github.com/Leonard-Don/index-inclusion-research) | Empirical-finance toolkit for event studies, matched controls, permutation tests and clustered standard errors. | Research design, reproducible pipelines, robustness tables and limitations. |
 
-## Additional research and trading-system experience
-
-- **A-share strategies:** sector rotation, call-auction signals, CSI 500 enhancement and a multi-asset martingale-grid cash pool; model holdings, costs and execution constraints and compare against explicit controls.
-- **Domestic futures CTA:** event-driven research with contract rolls, settlement, margin and close-today fees; cost-aware walk-forward validation, paper/backtest reconciliation and a CTP adapter.
-- **Crypto perpetuals:** Freqtrade research with 1h signals and a 1m exit adapter; shared-wallet, fee, funding and fill/equity checks, plus Docker deployment, monitoring and recovery.
-
-These systems include private research and company work; the public repos are
-separate showcases. Research backtests, paper execution and live performance
-are distinct forms of evidence.
-
 ## How I use AI in engineering
 
 I organize Codex, Claude Code, MCP and reusable skills/plugins around a
@@ -54,6 +44,3 @@ AI-assisted implementation is supported by inspectable code and tests.
 ## Other engineering projects
 
 - [QuantTradingApp](https://github.com/Leonard-Don/QuantTradingApp): Android stock-research demo with Kotlin, Room, local screening and review notes.
-
-Private/company code, credentials, account-connected trading systems and
-sensitive runtime data are not published here.
