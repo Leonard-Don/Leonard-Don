@@ -1,46 +1,35 @@
-# Zihan Tang (Leonard Don)
+# Hi, I'm Zihan 👋
 
-**Quantitative Research | Trading Systems | AI-assisted Engineering**
+I build software for exploring financial data, testing research ideas, and making results easier to inspect.
 
-I build quantitative research and trading systems across A-share equities,
-domestic futures and crypto perpetuals. My work connects strategy hypotheses,
-data pipelines, backtest validation, execution monitoring and post-trade
-attribution using Python/QMT and event-driven frameworks.
+I like working across the whole loop: data processing, analysis, APIs, and interfaces. My projects bring together an interest in financial markets and the practical work of building tools I can run, understand, and keep improving.
 
-I also support empirical financial research through event studies, DID,
-matched controls and robustness checks. Public repositories below are
-self-owned, sanitized showcases of research methods and engineering delivery.
+## Projects
 
-
-[LinkedIn](https://www.linkedin.com/in/zihan-tang-quant/) | [Public repositories](https://github.com/Leonard-Don?tab=repositories)
-
-## Start here
-
-| Project | What it demonstrates | Suggested review |
+| Project | What it's for | Explore |
 | --- | --- | --- |
-| [quant-trading-system](https://github.com/Leonard-Don/quant-trading-system) | A-share research infrastructure with backtesting, realtime market monitoring, industry heatmaps and paper-trading workflows. | Backtest logic, factor validation, data fallbacks, screenshots and regression tests. |
-| [super-pricing-system](https://github.com/Leonard-Don/super-pricing-system) | Asset-pricing and macro research platform with CAPM/FF3/DCF experiments, macro-factor dashboards and evidence-quality diagnostics. | Pricing models, research APIs, workflow orchestration and frontend/backend integration. |
-| [index-inclusion-research](https://github.com/Leonard-Don/index-inclusion-research) | Empirical-finance toolkit for event studies, matched controls, permutation tests and clustered standard errors. | Research design, reproducible pipelines, robustness tables and limitations. |
+| [quant-trading-system](https://github.com/Leonard-Don/quant-trading-system) | A research workspace for strategy backtesting, realtime market data, and industry heatmaps. | [Run locally](https://github.com/Leonard-Don/quant-trading-system/blob/main/README.md) · [Project structure](https://github.com/Leonard-Don/quant-trading-system/blob/main/docs/PROJECT_STRUCTURE.md) · [CI](https://github.com/Leonard-Don/quant-trading-system/actions) |
+| [super-pricing-system](https://github.com/Leonard-Don/super-pricing-system) | A separate workspace for asset-pricing experiments, macro monitoring, and organizing research tasks. | [Run locally](https://github.com/Leonard-Don/super-pricing-system/blob/main/README.md) · [API reference](https://github.com/Leonard-Don/super-pricing-system/blob/main/docs/API_REFERENCE.md) · [Contributing](https://github.com/Leonard-Don/super-pricing-system/blob/main/CONTRIBUTING.md) |
+| [index-inclusion-research](https://github.com/Leonard-Don/index-inclusion-research) | A reproducible, descriptive study of index-inclusion effects across Chinese and US equities, with a local research dashboard. | [Findings & limitations](https://github.com/Leonard-Don/index-inclusion-research#the-honest-version-read-this-first) · [Run locally](https://github.com/Leonard-Don/index-inclusion-research#run-it) |
+| [QuantTradingApp](https://github.com/Leonard-Don/QuantTradingApp) | An Android stock-research demo for local screening, historical simulations, and review notes, built with Kotlin and Room. | [Setup & project guide](https://github.com/Leonard-Don/QuantTradingApp/blob/main/README.md) · [Data sources](https://github.com/Leonard-Don/QuantTradingApp/blob/main/docs/DATA_PROVIDER_STRATEGY.md) |
 
-## How I use AI in engineering
+The two web platforms are independent projects: **quant-trading-system** focuses on backtesting and market observation; **super-pricing-system** focuses on pricing, macro context, and research workflows. Each has its own setup and documentation.
 
-I organize Codex, Claude Code, MCP and reusable skills/plugins around a
-concrete delivery loop:
+## How I build
 
-1. Break down the task and define trading rules, data assumptions and acceptance criteria.
-2. Use agents for implementation, debugging and code review.
-3. Check outputs with automated tests, regression comparisons and research/accounting validation.
-4. Review the evidence and document deployment or handover decisions.
+- **Start with something runnable.** I prefer local workflows that let me trace a result from its inputs through to the interface.
+- **Make assumptions visible.** Data quality, timing, costs, and statistical limitations belong alongside research results.
+- **Check the complete workflow.** I use unit tests, integration checks, and browser regression tests to connect code changes with what users actually see.
+- **Use AI with review.** Codex, Claude Code, and MCP are part of my development workflow. I make the design decisions, review changes, and validate the results.
 
-I own the architecture, trading logic, research validity and final validation.
-AI-assisted implementation is supported by inspectable code and tests.
+My main tools are **Python, SQL, FastAPI, React/TypeScript, and Docker**. I also explore Android development with **Kotlin**.
 
-## Core stack
+## What I'm exploring
 
-- **Research:** Python, SQL, pandas/NumPy, scikit-learn/statsmodels, causal backtesting, walk-forward validation, factor IC and event studies.
-- **Trading and engineering:** QMT/xtquant, Freqtrade, FastAPI, React/TypeScript, PostgreSQL/TimescaleDB, Redis/Celery, Docker, GitHub Actions and Playwright.
-- **AI workflows:** Codex, Claude Code, MCP, reusable skills/plugins, implementation review and regression validation.
+Reproducible research pipelines, clearer data visualizations, reliable local applications, and AI tools that help with development and verification.
 
-## Other engineering projects
+## Say hello
 
-- [QuantTradingApp](https://github.com/Leonard-Don/QuantTradingApp): Android stock-research demo with Kotlin, Room, local screening and review notes.
+Interested in research software, data tooling, or Android development? Questions, bug reports, and ideas are welcome in the relevant project's Issues. For a substantial contribution, open an Issue first so we can discuss the direction.
+
+[GitHub projects](https://github.com/Leonard-Don?tab=repositories) · [LinkedIn](https://www.linkedin.com/in/zihan-tang-quant/)
